@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { projects } from "../constants/project.js";
+import { projects } from "../constants/Project.js";
 
 
 export default function Projects() {
